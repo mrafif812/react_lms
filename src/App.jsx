@@ -7,7 +7,7 @@ function App() {
   useEffect(() => {
     const currentUser =  async () => {
       const user =  await getCurrentUser();
-      
+
       setuser(user.data)
     } 
     currentUser();

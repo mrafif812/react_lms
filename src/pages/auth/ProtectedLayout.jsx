@@ -38,10 +38,7 @@ export function ProtectedLayout() {
 
     return (
         <div>
-
-            <Topbar />
             <Outlet />
-            <Footer />
         </div>
     )
 }
